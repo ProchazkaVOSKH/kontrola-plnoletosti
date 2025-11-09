@@ -1,0 +1,9 @@
+#vysledek {
+    min-height: 50px;
+    font-weight: bold;
+    /* Efekt pro plynulejší změny */
+    transition: all 0.4s ease-in-out; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
